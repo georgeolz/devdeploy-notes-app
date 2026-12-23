@@ -1,0 +1,14 @@
+# Git & editor files
+.git
+.gitignore
+.vscode
+
+# Python cache & local environments
+__pycache__/
+*.pyc
+venv/
+
+# Secrets & docs not needed to run the app
+.env
+README.md
+Dockerfile
